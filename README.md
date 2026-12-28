@@ -23,4 +23,8 @@ Gereksinimler: Windows, .NET 6 SDK veya Visual Studio 2022.
 dotnet run --project DORT_ISLEM_OGREN
 ```
 
+## Lisans
+
+Bu proje [MIT](LICENSE) lisansıyla paylaşılmıştır.
+
 **Geliştirici:** [İsmail Esat Uçmak](https://github.com/ismailesatucmak)
